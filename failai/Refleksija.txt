@@ -1,0 +1,3 @@
+Sveiki, esu Liudvikas Aukstuolis. Kas labai padejo ir pavyko, kad mes praejome visas uzduotis, kurios siejo su siuo egzaminu, ypac diena pries. Labai padejo su tuom.
+Kur buvo sunku - errorai. Teko googlinti kodel man workflows/testai.yml faile rase, kad kainos-testai.sh buvo "permission denied". Nors chmod +x is mano puses buvo atliktas kelis kartus.
+O siaip viskas patiko man. Laukiu daugiau pamoku!

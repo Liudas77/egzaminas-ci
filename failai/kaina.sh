@@ -5,10 +5,10 @@ if [[ $# -ne 1 ]]; then
     exit 2
 fi
 
-if [[ $1 -lt 30 ]]; then
-    echo 0
+if [[ $1 -le 30 ]]; then
+    echo "0"
 elif [[ $1 -le 120 ]]; then
-    echo 2
+    echo "2"
 else
-    echo 5
+    echo "5"
 fi

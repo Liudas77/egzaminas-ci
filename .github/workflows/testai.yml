@@ -17,7 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti kainos testa
-        run: ./kainos-testas.sh
+        run: chmod +x ./kainos-testas.sh
+            ./kainos-testas.sh
         working-directory: failai
 
   diegimas:
